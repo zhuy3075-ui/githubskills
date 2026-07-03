@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub Push Governance"
+  short_description: "Govern GitHub repo, branch, README, and push flow"
+  default_prompt: "Use $github-push-governance when the user semantically means save, commit, push, sync, create a repo, choose test/pre-release/main, publish a release, or prepare a GitHub README. Apply L0/L1/L2 trigger levels, keep README quality high, and report commits/pushes in Simplified Chinese."
+policy:
+  allow_implicit_invocation: true
